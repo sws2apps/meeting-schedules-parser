@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   stripBidiControls,
   normalizeEasternArabicDigits,
+  normalizeDevanagariDigits,
   buildSourcePatterns,
   parseTitleIndex,
 } from '../../src/common/source_strategies.js';
@@ -167,6 +168,16 @@ describe('source_strategies', () => {
     it('preserves non-digit characters', () => {
       const src = 'hello-world_٢٠٢٤/۰۱/۰۱';
       expect(normalizeEasternArabicDigits(src)).toBe('hello-world_2024/01/01');
+    });
+  });
+
+  describe('normalizeDevanagariDigits', () => {
+    it('converts every Devanagari digit', () => {
+      expect(normalizeDevanagariDigits('०१२३४५६७८९')).toBe('0123456789');
+    });
+
+    it('leaves letters and western digits unchanged', () => {
+      expect(normalizeDevanagariDigits('मार्च 2-८')).toBe('मार्च 2-8');
     });
   });
 

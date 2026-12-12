@@ -1,15 +1,15 @@
 {
-	"januaryVariations": "January",
-	"februaryVariations": "February",
-	"marchVariations": "March",
-	"aprilVariations": "April",
-	"mayVariations": "May",
-	"juneVariations": "June",
-	"julyVariations": "July",
-	"augustVariations": "August",
-	"septemberVariations": "September",
-	"octoberVariations": "October",
-	"novemberVariations": "November",
-	"decemberVariations": "December",
-	"partMinutesSeparatorVariations": "min."
+	"januaryVariations": "जनवरी",
+	"februaryVariations": "फेब्रुअरी",
+	"marchVariations": "मार्च",
+	"aprilVariations": "अप्रिल",
+	"mayVariations": "मे",
+	"juneVariations": "जून",
+	"julyVariations": "जुलाई",
+	"augustVariations": "अगस्त",
+	"septemberVariations": "सेप्टेम्बर",
+	"octoberVariations": "अक्टोबर",
+	"novemberVariations": "नोभेम्बर",
+	"decemberVariations": "डिसेम्बर",
+	"partMinutesSeparatorVariations": "मि."
 }

@@ -4,13 +4,14 @@ import { getPartMinutesSeparatorVariations } from './language_rules.js';
 import { getLanguageProfile } from '../config/language_profiles.js';
 import {
   buildSourcePatterns,
+  normalizeDevanagariDigits,
   normalizeEasternArabicDigits,
   parseTitleIndex,
   stripBidiControls,
 } from './source_strategies.js';
 
 export const extractSongNumber = (src: string) => {
-  const parseNum = src.match(/(\d+)/);
+  const parseNum = normalizeDevanagariDigits(src).match(/(\d+)/);
 
   if (parseNum && parseNum.length > 0) {
     const firstNumber = +parseNum[0];
@@ -32,6 +33,10 @@ export const extractSourceEnhanced = (src: string, lang: string) => {
     src = normalizeEasternArabicDigits(src);
   }
 
+  if (profile.normalizers.includes('normalizeDevanagariDigits')) {
+    src = normalizeDevanagariDigits(src);
+  }
+
   const variations = getPartMinutesSeparatorVariations(lang);
 
   let finalSrc = src;
@@ -43,6 +48,10 @@ export const extractSourceEnhanced = (src: string, lang: string) => {
 
     if (profile.normalizers.includes('normalizeEasternArabicDigits')) {
       finalSrc = normalizeEasternArabicDigits(finalSrc);
+    }
+
+    if (profile.normalizers.includes('normalizeDevanagariDigits')) {
+      finalSrc = normalizeDevanagariDigits(finalSrc);
     }
   }
 

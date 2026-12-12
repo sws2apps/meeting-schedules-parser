@@ -82,7 +82,7 @@ export type MWBDateParsing = {
   [lang: string]: (groups: string[]) => MWBDateParsingResult;
 };
 
-export type NormalizerKey = 'stripBidiControls' | 'normalizeEasternArabicDigits';
+export type NormalizerKey = 'stripBidiControls' | 'normalizeEasternArabicDigits' | 'normalizeDevanagariDigits';
 
 export type LanguageProfile = {
   code: string;
