@@ -135,7 +135,7 @@ Currently, we support enhanced parsing for **45+ languages**. For a complete and
 - `src/node/utils.node.ts` and `src/browser/utils.browser.ts` for registered languages
 
 Supported languages include (but not limited to):
-Brazilian Portuguese, Bulgarian, Chinese (Simplified & Traditional), Dutch, English, Estonian, Finnish, French, German, Greek, Haitian Creole, Hebrew, Hindi, Hungarian, Iloko, Italian, Japanese, Kinyarwanda, Korean, Liberian English, Malagasy, Malay, Polish, Portuguese, Romanian, Russian, Slovenian, Spanish, Swahili, Swedish, Tagalog, Turkish, Ukrainian, Vietnamese, and more.
+Armenian, Brazilian Portuguese, Bulgarian, Cebuano, Chinese (Simplified & Traditional), Dutch, English, Estonian, Finnish, French, German, Greek, Haitian Creole, Hebrew, Hindi, Hungarian, Iloko, Italian, Japanese, Kinyarwanda, Korean, Liberian English, Malagasy, Malay, Mongolian, Nepali, Polish, Portuguese, Romanian, Russian, Slovenian, Spanish, Swahili, Swedish, Tagalog, Turkish, Ukrainian, Vietnamese, and more.
 
 For the other languages, you may use your own method to convert these outputs according to your needs to get the needed informations. If you want to contribute and add or improve language support, please follow [this guide](./TRANSLATION.md).
 

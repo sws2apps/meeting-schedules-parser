@@ -20,6 +20,11 @@
     "issue": "202511"
   },
   {
+    "language": "CV",
+    "name": "Cebuano",
+    "issue": "202511"
+  },
+  {
     "language": "E",
     "name": "English",
     "issue": "202511"
@@ -75,6 +80,11 @@
     "issue": "202511"
   },
   {
+    "language": "KHA",
+    "name": "Mongolian",
+    "issue": "202511"
+  },
+  {
     "language": "KO",
     "name": "Korean",
     "issue": "202511"
@@ -105,6 +115,11 @@
     "issue": "202511"
   },
   {
+    "language": "NP",
+    "name": "Nepali",
+    "issue": "202511"
+  },
+  {
     "language": "O",
     "name": "Dutch",
     "issue": "202511"
@@ -122,6 +137,11 @@
   {
     "language": "Q",
     "name": "Hebrew",
+    "issue": "202511"
+  },
+  {
+    "language": "REA",
+    "name": "Armenian",
     "issue": "202511"
   },
   {

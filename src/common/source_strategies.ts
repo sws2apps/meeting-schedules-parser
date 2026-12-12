@@ -31,6 +31,14 @@ export const normalizeEasternArabicDigits = (src: string) =>
     return String(code - 0x06f0);
   });
 
+/**
+ * Converts Devanagari numerals (०-९, \u0966-\u096F) to Western Arabic numerals (0-9).
+ *
+ * For example: ०१२३४ becomes 01234.
+ */
+export const normalizeDevanagariDigits = (src: string) =>
+  src.replace(/[\u0966-\u096F]/gu, (char) => String(char.charCodeAt(0) - 0x0966));
+
 export const buildSourcePatterns = (patternOptions: string[], variations: string): RegExp[] =>
   patternOptions.map((option) => {
     const source = option.replaceAll('{{VARIATIONS}}', variations);

@@ -6,6 +6,7 @@ import BL from '../locales/bg-BG/text.json' with { type: 'json' };
 import CH from '../locales/cmn-Hant/text.json' with { type: 'json' };
 import CHS from '../locales/ch-CHS/text.json' with { type: 'json' };
 import CR from '../locales/ht-HT/text.json' with { type: 'json' };
+import CV from '../locales/ceb-PH/text.json' with { type: 'json' };
 import E from '../locales/en/text.json' with { type: 'json' };
 import ELI from '../locales/en-LR/text.json' with { type: 'json' };
 import F from '../locales/fr-FR/text.json' with { type: 'json' };
@@ -17,16 +18,19 @@ import I from '../locales/it-IT/text.json' with { type: 'json' };
 import IL from '../locales/ilo-PH/text.json' with { type: 'json' };
 import J from '../locales/ja-JP/text.json' with { type: 'json' };
 import K from '../locales/uk-UA/text.json' with { type: 'json' };
+import KHA from '../locales/mn-MN/text.json' with { type: 'json' };
 import KO from '../locales/ko-KR/text.json' with { type: 'json' };
 import LSB from '../locales/pt-LSB/text.json' with { type: 'json' };
 import LSE from '../locales/es-LSE/text.json' with { type: 'json' };
 import M from '../locales/ro-RO/text.json' with { type: 'json' };
 import MG from '../locales/mg-MG/text.json' with { type: 'json' };
 import ML from '../locales/ms-MY/text.json' with { type: 'json' };
+import NP from '../locales/ne-NP/text.json' with { type: 'json' };
 import O from '../locales/nl-NL/text.json' with { type: 'json' };
 import P from '../locales/pl-PL/text.json' with { type: 'json' };
 import PGW from '../locales/wes-PGW/text.json' with { type: 'json' };
 import Q from '../locales/he-IL/text.json' with { type: 'json' };
+import REA from '../locales/hy-AM/text.json' with { type: 'json' };
 import S from '../locales/es-ES/text.json' with { type: 'json' };
 import ST from '../locales/et-EE/text.json' with { type: 'json' };
 import SV from '../locales/sl-SI/text.json' with { type: 'json' };
@@ -57,6 +61,7 @@ global.meeting_schedules_parser = {
     CH,
     CHS,
     CR,
+    CV,
     E,
     ELI,
     F,
@@ -68,16 +73,19 @@ global.meeting_schedules_parser = {
     IL,
     J,
     K,
+    KHA,
     KO,
     LSB,
     LSE,
     M,
     MG,
     ML,
+    NP,
     O,
     P,
     PGW,
     Q,
+    REA,
     S,
     ST,
     SV,

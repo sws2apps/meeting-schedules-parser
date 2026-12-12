@@ -1,22 +1,26 @@
 import { JWEPUBParserError } from '../classes/error.js';
 import { getMonthNames } from './language_rules.js';
 import { getLanguageProfile } from '../config/language_profiles.js';
+import { LanguageProfile } from '../types/index.js';
+import { normalizeDevanagariDigits } from './source_strategies.js';
 
 const clonePattern = (pattern: RegExp) => new RegExp(pattern.source, pattern.flags);
 
-const normalizeDateInput = (src: string) => {
-  return src
+const normalizeDateInput = (src: string, profile: LanguageProfile) => {
+  const normalized = src
     .trim()
     .replace('  ', ' ')
     .replace('​', '')
     .replace('⁠', '')
     .replace(/\u200F/g, '')
     .replace(/\u200B/g, '');
+
+  return profile.normalizers.includes('normalizeDevanagariDigits') ? normalizeDevanagariDigits(normalized) : normalized;
 };
 
 export const extractMWBDate = (src: string, year: number, lang: string) => {
   const profile = getLanguageProfile(lang);
-  const srcClean = normalizeDateInput(src);
+  const srcClean = normalizeDateInput(src, profile);
   let month = '';
   let date = '';
 
@@ -54,7 +58,7 @@ export const extractMWBDate = (src: string, year: number, lang: string) => {
 
 export const extractWTStudyDate = (src: string, lang: string, fallbackYear?: number, fallbackIssueMonth?: number) => {
   const profile = getLanguageProfile(lang);
-  src = normalizeDateInput(src);
+  src = normalizeDateInput(src, profile);
 
   let finalSrc = src;
   const overrideSrc = profile.textOverrides?.[src];
